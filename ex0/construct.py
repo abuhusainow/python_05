@@ -1,11 +1,12 @@
 import sys
+import os
 import site
 
 if __name__ == "__main__":
     if sys.prefix != sys.base_prefix:
         print("\nLABORATORY STATUS: The laboratory is sealed\n")
         print(f"Current Python: {sys.executable}")
-        venv_name: str = sys.prefix.split("/")[-1]
+        venv_name: str = os.path.basename(sys.prefix)
         print(f"Virtual Environment: {venv_name}")
         print(f"Environment Path: {sys.prefix}\n")
 
