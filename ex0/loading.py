@@ -1,10 +1,12 @@
 import importlib
 
 
-def main() -> None:
+if __name__ == "__main__":
     installed: bool = False
     try:
         mod = importlib.import_module("pandas")
+        print("REAGENT STATUS: Loading reagents...\n\n"
+              "Checking dependencies:\n")
         print(
             f"[OK] {mod.__name__} ({mod.__version__})",
             "- Data manipulation ready"
@@ -16,11 +18,11 @@ def main() -> None:
             )
         installed = True
     except ImportError:
-        print("Import didn't work for!")
+        print("Import didn't work!")
 
     if installed is True:
         print(
-            "\npip vs Poetry:",
+            "\npip vs Poetry:\n",
             " requirements.txt declares what to install;",
             "pip resolves it at install time.\n",
             " pyproject.toml declares the same constraints,",
@@ -28,7 +30,3 @@ def main() -> None:
             " versions in poetry.lock so every install is identical.\n",
             "\nAll reagents present and accounted for.\n"
             )
-
-
-if __name__ == "__main__":
-    main()

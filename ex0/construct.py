@@ -11,9 +11,9 @@ if __name__ == "__main__":
         print(f"Environment Path: {sys.prefix}\n")
 
         print(
-            "SUCCESS: You are working in an isolated environment!\n" +
+            "SUCCESS: You are working in an isolated environment!\n"
             "Safe to install reagents without affecting\nthe global system.\n")
-        print(f"Reagent installation path:\n{site.getsitepackages()[0]}")
+        print(f"Re  agent installation path:\n{site.getsitepackages()[0]}")
     else:
         print("\nLABORATORY STATUS: You are working in the open\n")
         print(f"Current Python: {sys.executable}")
@@ -21,9 +21,9 @@ if __name__ == "__main__":
         print("\nWARNING: You are in the global environment!")
         print("Every reagent you install here leaks into the whole system.\n")
         print(
-            "To seal the laboratory, run:\n" +
-            "python3 -m venv lab_env\n" +
-            "source lab_env/bin/activate # On Unix\n" +
-            "lab_env'\'Scripts'\'activate # On Windows\n" +
+            "To seal the laboratory, run:\n"
+            "python3 -m venv lab_env\n"
+            "source lab_env/bin/activate # On Unix\n"
+            "lab_env\\Scripts\\activate # On Windows\n"
             "\nThen run this program again."
             )
