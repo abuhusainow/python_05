@@ -6,7 +6,7 @@ def light_spell_allowed_ingredients() -> list[str]:
 
 
 def light_spell_record(spell_name: str, ingredients: str) -> str:
-    validation_result: str = validate_ingredients(ingredients)
-    if "INVALID" not in validation_result and "VALID" in validation_result:
-        return f"Spell recorded: {spell_name} ({validation_result})"
-    return f"Spell rejected: {spell_name} ({validation_result})"
+    valid_res: str = validate_ingredients(ingredients)
+    if "INVALID" not in valid_res and "VALID" in valid_res:
+        return f"Spell recorded: {spell_name} ({valid_res})"
+    return f"Spell rejected: {spell_name} ({valid_res})"
